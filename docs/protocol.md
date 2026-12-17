@@ -46,3 +46,11 @@ A provider-managed view MAY use direct authenticated calls instead of the relay.
 ## Return and teardown
 
 No automatic text export through tool results, diagnostics, titles, model-context updates or notifications. No silent provider fallback. Closing or resetting MUST discard application history and prevent late results from repopulating the view. Production providers must expire sessions and cancel pending work. A deployment that permits export needs separate rules and consent outside this profile.
+
+### Optional disclosure experiment
+
+The default is no return. A deployment that needs a handoff should authorize launch, record access and disclosure independently. Select the approved task and destination before retrieval. Unknown authorities, destinations or classifications must stop the operation. An outer message already submitted cannot be recalled by this protocol.
+
+A separate disclosure policy should bind the task, authorized reviewer, exact recipient, permitted status and current evidence version. Display the exact payload and recipient before approval. Recheck permissions at delivery and reject changed, cancelled, stale or repeated releases. Limit repeated queries that could reveal a threshold. If no status is safe, finish privately. Never depend on a generative redaction step to enforce this boundary.
+
+The [synthetic pilot](../examples/close) exercises a subset using a process flag and an in-memory decision. It has no authenticated recipient or proof of reviewer presence. Its local event sink does not add a return channel to the MCP profile.

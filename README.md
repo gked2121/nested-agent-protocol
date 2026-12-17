@@ -4,6 +4,10 @@ A working draft and runnable reference for opening a second conversation in an M
 
 This repository implements the relay profile using fictional greenhouse data. The deterministic assistant joins two sources without a model download, credentials, or a paid service. Use the example to test the protocol before attaching a model.
 
+## Can another team act without seeing the records?
+
+The [month-end experiment](examples/close) compares an empty nested panel with a standalone app. Both reconcile synthetic records. A separate simulated approval can send one status to an Accounting checklist. No private answer returns to the outer model. See the [recorded trials](examples/close/evidence/results.json). Run `npm run pilot` after installing dependencies and Playwright Chromium.
+
 ## Run locally
 
 Use Node.js 22.15 or later with npm.

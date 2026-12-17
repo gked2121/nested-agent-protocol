@@ -11,7 +11,8 @@
     "demo": "node src/demo.mjs",
     "test": "node --test test/*.test.mjs",
     "test:browser": "node test/browser.mjs",
-    "check": "npm test && npm run test:browser"
+    "check": "npm test && npm run test:browser",
+    "pilot": "cd examples/close && node run.mjs"
   },
   "dependencies": {
     "@modelcontextprotocol/ext-apps": "1.5.0",

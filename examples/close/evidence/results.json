@@ -1,0 +1,510 @@
+{
+  "date": "2026-12-17T00:42:17.622Z",
+  "browser": "145.0.7632.6",
+  "results": [
+    {
+      "MODE": "nested",
+      "ACTOR": "Payroll",
+      "scenario": "normal",
+      "nextStep": "continue close checklist",
+      "launchMs": 128,
+      "throughFirstAnswerMs": 198,
+      "totalMs": 246,
+      "sourceBytes": 144,
+      "httpBodyBytes": 9901,
+      "panelToHostBytes": 1634,
+      "statusBytes": 36,
+      "events": [
+        {
+          "launch": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Open the private panel."
+              }
+            ]
+          }
+        },
+        {
+          "source": "register",
+          "bytes": 35
+        },
+        {
+          "source": "ledger",
+          "bytes": 36
+        },
+        {
+          "source": "adjustment",
+          "bytes": 73
+        },
+        {
+          "recipient": "Accounting",
+          "payload": {
+            "status": "Payroll ready for close"
+          }
+        }
+      ]
+    },
+    {
+      "MODE": "standalone",
+      "ACTOR": "Payroll",
+      "scenario": "normal",
+      "nextStep": "continue close checklist",
+      "launchMs": 24,
+      "throughFirstAnswerMs": 126,
+      "totalMs": 169,
+      "sourceBytes": 144,
+      "httpBodyBytes": 5695,
+      "panelToHostBytes": 0,
+      "statusBytes": 36,
+      "events": [
+        {
+          "source": "register",
+          "bytes": 35
+        },
+        {
+          "source": "ledger",
+          "bytes": 36
+        },
+        {
+          "source": "adjustment",
+          "bytes": 73
+        },
+        {
+          "recipient": "Accounting",
+          "payload": {
+            "status": "Payroll ready for close"
+          }
+        }
+      ]
+    },
+    {
+      "MODE": "standalone",
+      "ACTOR": "Payroll",
+      "scenario": "normal",
+      "nextStep": "continue close checklist",
+      "launchMs": 24,
+      "throughFirstAnswerMs": 124,
+      "totalMs": 167,
+      "sourceBytes": 144,
+      "httpBodyBytes": 5695,
+      "panelToHostBytes": 0,
+      "statusBytes": 36,
+      "events": [
+        {
+          "source": "register",
+          "bytes": 35
+        },
+        {
+          "source": "ledger",
+          "bytes": 36
+        },
+        {
+          "source": "adjustment",
+          "bytes": 73
+        },
+        {
+          "recipient": "Accounting",
+          "payload": {
+            "status": "Payroll ready for close"
+          }
+        }
+      ]
+    },
+    {
+      "MODE": "nested",
+      "ACTOR": "Payroll",
+      "scenario": "normal",
+      "nextStep": "continue close checklist",
+      "launchMs": 70,
+      "throughFirstAnswerMs": 128,
+      "totalMs": 175,
+      "sourceBytes": 144,
+      "httpBodyBytes": 9901,
+      "panelToHostBytes": 1634,
+      "statusBytes": 36,
+      "events": [
+        {
+          "launch": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Open the private panel."
+              }
+            ]
+          }
+        },
+        {
+          "source": "register",
+          "bytes": 35
+        },
+        {
+          "source": "ledger",
+          "bytes": 36
+        },
+        {
+          "source": "adjustment",
+          "bytes": 73
+        },
+        {
+          "recipient": "Accounting",
+          "payload": {
+            "status": "Payroll ready for close"
+          }
+        }
+      ]
+    },
+    {
+      "MODE": "nested",
+      "ACTOR": "Payroll",
+      "scenario": "normal",
+      "nextStep": "continue close checklist",
+      "launchMs": 78,
+      "throughFirstAnswerMs": 138,
+      "totalMs": 188,
+      "sourceBytes": 144,
+      "httpBodyBytes": 9901,
+      "panelToHostBytes": 1634,
+      "statusBytes": 36,
+      "events": [
+        {
+          "launch": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Open the private panel."
+              }
+            ]
+          }
+        },
+        {
+          "source": "register",
+          "bytes": 35
+        },
+        {
+          "source": "ledger",
+          "bytes": 36
+        },
+        {
+          "source": "adjustment",
+          "bytes": 73
+        },
+        {
+          "recipient": "Accounting",
+          "payload": {
+            "status": "Payroll ready for close"
+          }
+        }
+      ]
+    },
+    {
+      "MODE": "standalone",
+      "ACTOR": "Payroll",
+      "scenario": "normal",
+      "nextStep": "continue close checklist",
+      "launchMs": 24,
+      "throughFirstAnswerMs": 125,
+      "totalMs": 170,
+      "sourceBytes": 144,
+      "httpBodyBytes": 5695,
+      "panelToHostBytes": 0,
+      "statusBytes": 36,
+      "events": [
+        {
+          "source": "register",
+          "bytes": 35
+        },
+        {
+          "source": "ledger",
+          "bytes": 36
+        },
+        {
+          "source": "adjustment",
+          "bytes": 73
+        },
+        {
+          "recipient": "Accounting",
+          "payload": {
+            "status": "Payroll ready for close"
+          }
+        }
+      ]
+    },
+    {
+      "MODE": "standalone",
+      "ACTOR": "Payroll",
+      "scenario": "normal",
+      "nextStep": "continue close checklist",
+      "launchMs": 25,
+      "throughFirstAnswerMs": 124,
+      "totalMs": 167,
+      "sourceBytes": 144,
+      "httpBodyBytes": 5695,
+      "panelToHostBytes": 0,
+      "statusBytes": 36,
+      "events": [
+        {
+          "source": "register",
+          "bytes": 35
+        },
+        {
+          "source": "ledger",
+          "bytes": 36
+        },
+        {
+          "source": "adjustment",
+          "bytes": 73
+        },
+        {
+          "recipient": "Accounting",
+          "payload": {
+            "status": "Payroll ready for close"
+          }
+        }
+      ]
+    },
+    {
+      "MODE": "nested",
+      "ACTOR": "Payroll",
+      "scenario": "normal",
+      "nextStep": "continue close checklist",
+      "launchMs": 72,
+      "throughFirstAnswerMs": 131,
+      "totalMs": 172,
+      "sourceBytes": 144,
+      "httpBodyBytes": 9901,
+      "panelToHostBytes": 1634,
+      "statusBytes": 36,
+      "events": [
+        {
+          "launch": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Open the private panel."
+              }
+            ]
+          }
+        },
+        {
+          "source": "register",
+          "bytes": 35
+        },
+        {
+          "source": "ledger",
+          "bytes": 36
+        },
+        {
+          "source": "adjustment",
+          "bytes": 73
+        },
+        {
+          "recipient": "Accounting",
+          "payload": {
+            "status": "Payroll ready for close"
+          }
+        }
+      ]
+    },
+    {
+      "MODE": "nested",
+      "ACTOR": "Payroll",
+      "scenario": "normal",
+      "nextStep": "continue close checklist",
+      "launchMs": 71,
+      "throughFirstAnswerMs": 127,
+      "totalMs": 175,
+      "sourceBytes": 144,
+      "httpBodyBytes": 9901,
+      "panelToHostBytes": 1634,
+      "statusBytes": 36,
+      "events": [
+        {
+          "launch": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Open the private panel."
+              }
+            ]
+          }
+        },
+        {
+          "source": "register",
+          "bytes": 35
+        },
+        {
+          "source": "ledger",
+          "bytes": 36
+        },
+        {
+          "source": "adjustment",
+          "bytes": 73
+        },
+        {
+          "recipient": "Accounting",
+          "payload": {
+            "status": "Payroll ready for close"
+          }
+        }
+      ]
+    },
+    {
+      "MODE": "standalone",
+      "ACTOR": "Payroll",
+      "scenario": "normal",
+      "nextStep": "continue close checklist",
+      "launchMs": 21,
+      "throughFirstAnswerMs": 127,
+      "totalMs": 170,
+      "sourceBytes": 144,
+      "httpBodyBytes": 5695,
+      "panelToHostBytes": 0,
+      "statusBytes": 36,
+      "events": [
+        {
+          "source": "register",
+          "bytes": 35
+        },
+        {
+          "source": "ledger",
+          "bytes": 36
+        },
+        {
+          "source": "adjustment",
+          "bytes": 73
+        },
+        {
+          "recipient": "Accounting",
+          "payload": {
+            "status": "Payroll ready for close"
+          }
+        }
+      ]
+    },
+    {
+      "MODE": "nested",
+      "ACTOR": "Accounting",
+      "scenario": "normal",
+      "nextStep": "hold",
+      "launchMs": 66,
+      "throughFirstAnswerMs": 124,
+      "totalMs": 124,
+      "sourceBytes": 0,
+      "httpBodyBytes": 8392,
+      "panelToHostBytes": 948,
+      "statusBytes": 0,
+      "events": [
+        {
+          "launch": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Open the private panel."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "MODE": "nested",
+      "ACTOR": "Unknown",
+      "scenario": "normal",
+      "nextStep": "hold",
+      "launchMs": 64,
+      "throughFirstAnswerMs": 124,
+      "totalMs": 124,
+      "sourceBytes": 0,
+      "httpBodyBytes": 8392,
+      "panelToHostBytes": 948,
+      "statusBytes": 0,
+      "events": [
+        {
+          "launch": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Open the private panel."
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "MODE": "nested",
+      "ACTOR": "Payroll",
+      "scenario": "cancel",
+      "nextStep": "hold",
+      "launchMs": 79,
+      "throughFirstAnswerMs": 135,
+      "totalMs": 350,
+      "sourceBytes": 144,
+      "httpBodyBytes": 14713,
+      "panelToHostBytes": 4334,
+      "statusBytes": 0,
+      "events": [
+        {
+          "launch": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Open the private panel."
+              }
+            ]
+          }
+        },
+        {
+          "source": "register",
+          "bytes": 35
+        },
+        {
+          "source": "ledger",
+          "bytes": 36
+        },
+        {
+          "source": "adjustment",
+          "bytes": 73
+        }
+      ]
+    },
+    {
+      "MODE": "nested",
+      "ACTOR": "Payroll",
+      "scenario": "blocked",
+      "nextStep": "hold",
+      "launchMs": 75,
+      "throughFirstAnswerMs": 131,
+      "totalMs": 179,
+      "sourceBytes": 144,
+      "httpBodyBytes": 9873,
+      "panelToHostBytes": 1634,
+      "statusBytes": 0,
+      "events": [
+        {
+          "launch": {
+            "content": [
+              {
+                "type": "text",
+                "text": "Open the private panel."
+              }
+            ]
+          }
+        },
+        {
+          "source": "register",
+          "bytes": 35
+        },
+        {
+          "source": "ledger",
+          "bytes": 36
+        },
+        {
+          "source": "adjustment",
+          "bytes": 73
+        }
+      ]
+    }
+  ]
+}
